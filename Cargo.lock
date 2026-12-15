@@ -861,9 +861,9 @@ dependencies = [
 
 [[package]]
 name = "serde_json"
-version = "1.0.154"
+version = "1.0.157"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e7e9cc8b1b85264074fbcc02a88680c4096b1e47df8f739dceb03bf482f04bd6"
+checksum = "debc07d7854b58dfc9e9b75c1ed833dbc8fa7e5a1458fc0c7e33d217567eb9cc"
 dependencies = [
  "itoa",
  "memchr",
@@ -1137,7 +1137,7 @@ checksum = "f17a85883d4e6d00e8a97c586de764dabcc06133f7f1d55dce5cdc070ad7fe59"
 [[package]]
 name = "wtp-agent"
 version = "0.1.0"
-source = "git+https://github.com/project-wutong/wutong-core?branch=main#ebd151cd583085c1148cc9edb1d0cb4ce8845c93"
+source = "git+https://github.com/project-wutong/wutong-core?branch=main#358e33613f62f549183495f7ea24322029be3575"
 dependencies = [
  "wtp-types",
 ]
@@ -1145,7 +1145,7 @@ dependencies = [
 [[package]]
 name = "wtp-crypto"
 version = "0.1.0"
-source = "git+https://github.com/project-wutong/wutong-core?branch=main#ebd151cd583085c1148cc9edb1d0cb4ce8845c93"
+source = "git+https://github.com/project-wutong/wutong-core?branch=main#358e33613f62f549183495f7ea24322029be3575"
 dependencies = [
  "base64",
  "ed25519-dalek",
@@ -1158,7 +1158,7 @@ dependencies = [
 [[package]]
 name = "wtp-document"
 version = "0.1.0"
-source = "git+https://github.com/project-wutong/wutong-core?branch=main#ebd151cd583085c1148cc9edb1d0cb4ce8845c93"
+source = "git+https://github.com/project-wutong/wutong-core?branch=main#358e33613f62f549183495f7ea24322029be3575"
 dependencies = [
  "wtp-types",
  "wtp-wire",
@@ -1167,7 +1167,7 @@ dependencies = [
 [[package]]
 name = "wtp-policy"
 version = "0.1.0"
-source = "git+https://github.com/project-wutong/wutong-core?branch=main#ebd151cd583085c1148cc9edb1d0cb4ce8845c93"
+source = "git+https://github.com/project-wutong/wutong-core?branch=main#358e33613f62f549183495f7ea24322029be3575"
 dependencies = [
  "wtp-types",
 ]
@@ -1175,7 +1175,7 @@ dependencies = [
 [[package]]
 name = "wtp-types"
 version = "0.1.0"
-source = "git+https://github.com/project-wutong/wutong-core?branch=main#ebd151cd583085c1148cc9edb1d0cb4ce8845c93"
+source = "git+https://github.com/project-wutong/wutong-core?branch=main#358e33613f62f549183495f7ea24322029be3575"
 dependencies = [
  "serde",
  "serde_json",
@@ -1185,7 +1185,7 @@ dependencies = [
 [[package]]
 name = "wtp-wire"
 version = "0.1.0"
-source = "git+https://github.com/project-wutong/wutong-core?branch=main#ebd151cd583085c1148cc9edb1d0cb4ce8845c93"
+source = "git+https://github.com/project-wutong/wutong-core?branch=main#358e33613f62f549183495f7ea24322029be3575"
 dependencies = [
  "hex",
  "jsonschema",
@@ -1197,7 +1197,7 @@ dependencies = [
 [[package]]
 name = "wutong-core"
 version = "0.1.0"
-source = "git+https://github.com/project-wutong/wutong-core?branch=main#ebd151cd583085c1148cc9edb1d0cb4ce8845c93"
+source = "git+https://github.com/project-wutong/wutong-core?branch=main#358e33613f62f549183495f7ea24322029be3575"
 dependencies = [
  "serde_json",
  "wtp-agent",
